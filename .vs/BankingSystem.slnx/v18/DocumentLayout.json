@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|c:\\users\\aiman\\source\\repos\\bankingsystem\\bankingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|solutionrelative:bankingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|c:\\users\\aiman\\source\\repos\\bankingsystem\\bankingsystem\\bankagreement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|solutionrelative:bankingsystem\\bankagreement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|c:\\users\\aiman\\source\\repos\\bankingsystem\\bankingsystem\\bankadviser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|solutionrelative:bankingsystem\\bankadviser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|c:\\users\\aiman\\source\\repos\\bankingsystem\\bankingsystem\\savings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|solutionrelative:bankingsystem\\savings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|c:\\users\\aiman\\source\\repos\\bankingsystem\\bankingsystem\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|solutionrelative:bankingsystem\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|c:\\users\\aiman\\source\\repos\\bankingsystem\\bankingsystem\\issues.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|solutionrelative:bankingsystem\\issues.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|c:\\users\\aiman\\source\\repos\\bankingsystem\\bankingsystem\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|solutionrelative:bankingsystem\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|c:\\users\\aiman\\source\\repos\\bankingsystem\\bankingsystem\\accounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66629360-C1C3-426D-8209-2D20228B7A6F}|BankingSystem\\BankingSystem.csproj|solutionrelative:bankingsystem\\accounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\Client.cs",
+              "RelativeDocumentMoniker": "BankingSystem\\Client.cs",
+              "ToolTip": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\Client.cs",
+              "RelativeToolTip": "BankingSystem\\Client.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T12:46:18.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BankAgreement.cs",
+              "DocumentMoniker": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\BankAgreement.cs",
+              "RelativeDocumentMoniker": "BankingSystem\\BankAgreement.cs",
+              "ToolTip": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\BankAgreement.cs",
+              "RelativeToolTip": "BankingSystem\\BankAgreement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T12:59:31.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\Loan.cs",
+              "RelativeDocumentMoniker": "BankingSystem\\Loan.cs",
+              "ToolTip": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\Loan.cs",
+              "RelativeToolTip": "BankingSystem\\Loan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T12:59:08.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BankAdviser.cs",
+              "DocumentMoniker": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\BankAdviser.cs",
+              "RelativeDocumentMoniker": "BankingSystem\\BankAdviser.cs",
+              "ToolTip": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\BankAdviser.cs",
+              "RelativeToolTip": "BankingSystem\\BankAdviser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T12:52:31.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Savings.cs",
+              "DocumentMoniker": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\Savings.cs",
+              "RelativeDocumentMoniker": "BankingSystem\\Savings.cs",
+              "ToolTip": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\Savings.cs",
+              "RelativeToolTip": "BankingSystem\\Savings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T12:51:47.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Issues.cs",
+              "DocumentMoniker": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\Issues.cs",
+              "RelativeDocumentMoniker": "BankingSystem\\Issues.cs",
+              "ToolTip": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\Issues.cs",
+              "RelativeToolTip": "BankingSystem\\Issues.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T12:48:02.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Accounts.cs",
+              "DocumentMoniker": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\Accounts.cs",
+              "RelativeDocumentMoniker": "BankingSystem\\Accounts.cs",
+              "ToolTip": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\Accounts.cs",
+              "RelativeToolTip": "BankingSystem\\Accounts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T12:43:36.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\Program.cs",
+              "RelativeDocumentMoniker": "BankingSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\AIMAN\\source\\repos\\BankingSystem\\BankingSystem\\Program.cs",
+              "RelativeToolTip": "BankingSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T12:35:40.245Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
